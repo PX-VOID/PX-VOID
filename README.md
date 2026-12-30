@@ -93,6 +93,7 @@ familiar   ONNX · LoRa · PHP · low-level hardware
 | **ntxt** | two-person realtime comms — presence, voice, video | `JS` `Firebase` `WebRTC` | private |
 | **VOIDX OS** | the operating layer of the organization | `React` `FastAPI` `Postgres` | private |
 | **Score** | CBSE Class 10 board-prep portal | `HTML` `static` `Render` | [repo](https://github.com/PX-VOID/score-frontend) |
+| **X5** | Partial OS for Android — lightweight Linux-style dev environment with terminal, tiling GUI, browser, file manager, and AI harnesses | `Kotlin` `Rust` `Android` | [repo](https://github.com/PX-VOID/X5-workstation) |
 
 **Internal (VOIDX).** Private systems in active development inside the organization.
 

@@ -235,10 +235,7 @@ but a **third variant** — the version that only exists because both halves gre
 modeldoctor, the VOID OSINT workspace, and the local-first agent ecosystem running on one
 ThinkPad instead of a rented server.
 
-**Currently building:** VOID READER v3 (ESP32 desk robot), VOID OS (personal Linux), and
-the second brain to connect Emma, Luna, and Aqua without collapsing them.
 
----
 
 
 <p align="center">

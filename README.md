@@ -93,7 +93,6 @@ familiar   ONNX · LoRa · PHP · low-level hardware
 | **ntxt** | two-person realtime comms — presence, voice, video | `JS` `Firebase` `WebRTC` | private |
 | **VOIDX OS** | the operating layer of the organization | `React` `FastAPI` `Postgres` | private |
 | **Score** | CBSE Class 10 board-prep portal | `HTML` `static` `Render` | [repo](https://github.com/PX-VOID/score-frontend) |
-| **X5** | Partial OS for Android — lightweight Linux-style dev environment with terminal, tiling GUI, browser, file manager, and AI harnesses | `Kotlin` `Rust` `Android` | [repo](https://github.com/PX-VOID/X5-workstation) |
 
 **Internal (VOIDX).** Private systems in active development inside the organization.
 
@@ -235,7 +234,10 @@ but a **third variant** — the version that only exists because both halves gre
 modeldoctor, the VOID OSINT workspace, and the local-first agent ecosystem running on one
 ThinkPad instead of a rented server.
 
+**Currently building:** VOID READER v3 (ESP32 desk robot), VOID OS (personal Linux), and
+the second brain to connect Emma, Luna, and Aqua without collapsing them.
 
+---
 
 
 <p align="center">

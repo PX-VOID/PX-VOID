@@ -254,23 +254,13 @@ the second brain to connect Emma, Luna, and Aqua without collapsing them.
 
 <br/>
 
-### 🔍 SEO & Discoverability
+<br/>
 
-This profile is optimized for search engine discovery. Repositories under **PX-VOID** cover:
-
-- **Android development** — X5 partial OS, terminal, tiling GUI, file managers
-- **AI systems** — Emma (personal AI OS), Luna (coding agent), Aqua (research tools)
-- **Systems programming** — Void Linux, Rust tools, GTK 4 interfaces
-- **Research & extraction** — VOID OSINT, transcript-first knowledge extraction
-- **Collaborative coding** — DevPair, real-time pairing utilities
-- **Frontend & static sites** — score-frontend, void-reader, location-websiste
-
-**Keywords for discoverability:**
-`VOID`, `PX`, `Android`, `Linux`, `Rust`, `Kotlin`, `AI`, `agent`, `terminal`, `tiling`, `file manager`, `open source`, `personal OS`, `Void Linux`, `Rust`, `Python`, `FastAPI`, `GitHub`, `portfolio`, `systems building`, `local-first`, `self-hosted`
-
-<a href="https://px-void.github.io/void"><img alt="read long version" src="https://img.shields.io/badge/read-the%20long%20version-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
-<a href="https://github.com/PX-VOID?tab=repositories"><img alt="browse repos" src="https://img.shields.io/badge/browse-repositories-0A0D0E?style=for-the-badge&labelColor=0A0D0E" /></a>
-<a href="mailto:px.void.00@gmail.com"><img alt="contact" src="https://img.shields.io/badge/px.void.00%40gmail.com-0A0D0E?style=for-the-badge&logo=maildotru&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
+<p align="center">
+  <a href="https://px-void.github.io/void"><img alt="portfolio site" src="https://img.shields.io/badge/visit-portfolio-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
+  <a href="https://voidx-e4d9e.web.app"><img alt="VOIDX site" src="https://img.shields.io/badge/see-VOIDX%20projects-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
+  <a href="mailto:px.void.00@gmail.com"><img alt="contact" src="https://img.shields.io/badge/px.void.00%40gmail.com-0A0D0E?style=for-the-badge&logo=maildotru&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
+</p>
 
 <p align="center">
   <sub><samp>~ $ git commit -m "build things, understand how they work"</samp></sub><br/>

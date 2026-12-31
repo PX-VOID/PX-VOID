@@ -86,13 +86,26 @@ familiar   ONNX · LoRa · PHP · low-level hardware
 | **Emma** | personal AI OS — 4-tier memory, voice, planning, scheduling | `Python` `FastAPI` `Ollama` `Vosk` `SQLite` | [repo](https://github.com/PX-VOID/emma) |
 | **Luna** | coding agent — tool calling, sessions, local-first orchestration | `Python` `SQLAlchemy` `LLM APIs` | [repo](https://github.com/PX-VOID/luna) |
 | **Aqua** | research + study — quizzes, knowledge capture, literature review | `Python` `ChromaDB` `ONNX` | [repo](https://github.com/PX-VOID/aqua) |
+| **Nebula** | GTK4/libadwaita XBPS frontend with Waypoint/Btrfs snapshot rollback | `Rust` `GTK 4` `libadwaita` `XBPS` | [repo](https://github.com/PX-VOID/nebula-gtk) |
 | **VOID OSINT** | transcript-first, source-grounded extraction workspace | `Python` `uv` `SQLite` `ruff` `mypy` | [repo](https://github.com/PX-VOID/VOID-OSINT-extractor) |
+| **modeldoctor** | probe any AI provider key, list models, verify each with a live call | `Node.js` `CLI` `REST` `Web UI` | [repo](https://github.com/PX-VOID/modeldoctor) |
 | **DevPair** | real-time pairing, shared sessions, AI pair programming | `HTML` `JS` `PHP` `Groq` | [repo](https://github.com/PX-VOID/dev-pair) |
-| **X5** | next-gen system — coming soon | `Rust` `Python` | [repo](https://github.com/PX-VOID/x5) |
+| **ntxt** | two-person realtime comms — presence, voice, video | `JS` `Firebase` `WebRTC` | private |
+| **VOIDX OS** | the operating layer of the organization | `React` `FastAPI` `Postgres` | private |
+| **Score** | CBSE Class 10 board-prep portal | `HTML` `static` `Render` | [repo](https://github.com/PX-VOID/score-frontend) |
 
-To see my all projects in detail overview, go to my portfolio https://px-void.github.io/void/
+**Internal (VOIDX).** Private systems in active development inside the organization.
 
-There are internal projects of my VOIDX organization, if you are interested in knowing about those then go to https://voidx-e4d9e.web.app/projects.html
+| system | what it is | state |
+|---|---|---|
+| **Aether** | distributed cognition framework for autonomous decision-making | Alpha · 4 members |
+| **Monolith** | self-healing infrastructure primitives for resilient networks | Beta · 3 members |
+| **Signal Path** | encrypted, metadata-resistant comms for high-latency links | Prototype · 2 members |
+| **Atlas** | semantic knowledge graph for research artifacts and institutional memory | Production · 5 members |
+| **Drift** | multi-agent simulation for testing coordination protocols | Research · 3 members |
+
+Two agents are not three chat windows. Each has its own process, configuration, memory,
+and job. A separate second brain is planned to connect them without collapsing them.
 
 ---
 
@@ -154,7 +167,7 @@ ending. It was a **2.5-year time skip**: two founders, two branches, growing sep
 purpose, each proving the model on their own terms.
 
 I lead **VOIDX** — half of PX, not a side project and not a sub-brand. The other half runs
-under **Pash** ([PXPrashantYadav](https://github.com/PXPrashantYadav)). The recombination is already planned: not a merger back into the old shape,
+under **Pash**. The recombination is already planned: not a merger back into the old shape,
 but a **third variant** — the version that only exists because both halves grew up first.
 
 | | branch | lead | state |

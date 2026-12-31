@@ -255,16 +255,6 @@ the second brain to connect Emma, Luna, and Aqua without collapsing them.
 <br/>
 
 <p align="center">
-  <a href="https://px-void.github.io/void"><img alt="portfolio" src="https://img.shields.io/badge/read-the%20long%20version-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
-  <a href="https://github.com/PX-VOID?tab=repositories"><img alt="repos" src="https://img.shields.io/badge/browse-repositories-0A0D0E?style=for-the-badge&labelColor=0A0D0E" /></a>
-  <a href="mailto:px.void.00@gmail.com"><img alt="mail" src="https://img.shields.io/badge/px.void.00%40gmail.com-0A0D0E?style=for-the-badge&logo=maildotru&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
-
-  <a href="https://broniqlabs.com"><img alt="BroniqLabs" src="https://img.shields.io/badge/Broniqlabs-Head%20of%20Web%20Development-0A0D0E?style=flat-square&logo=ghost&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
-  <a href="https://pxhyperclutch.site"><img alt="pxhyperclutch" src="https://img.shields.io/badge/pxhyperclutch.site-PX%20flagship-0A0D0E?style=flat-square&logo=chrome&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
-  <a href="https://voidx-e4d9e.web.app"><img alt="VOIDX" src="https://img.shields.io/badge/VOIDX-official%20site-0A0D0E?style=flat-square&logo=firefox&logoColor=8AF5C0&labelColor=0A0D0E" /></a>
-</p>
-
-<p align="center">
   <sub><samp>~ $ git commit -m "build things, understand how they work"</samp></sub><br/>
   <sub><samp>VOID · ThinkPad T490 · Void Linux · runit · local-first</samp></sub>
 </p>
